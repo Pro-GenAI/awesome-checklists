@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06 — Optional public URL visitor smoke check
+
+- Added a manual signed-out visit example for LAUNCH-103 and LAUNCH-109 in the frontend optional tooling reference; no checklist IDs, requirements, or review status changed.
+
 ## 2026-11-16 — Licensing scope, SPDX and voluntary reuse credit
 
 - Documented the CC0-for-original-content / MIT-for-code path scopes, third-party exclusions and mixed-file rules in [LICENSING.md](LICENSING.md); the legal licenses themselves are unchanged.
